@@ -1,6 +1,6 @@
 # Welcome to the XXc3-Science-Hack-and-Communication-Assembley wiki!
 
-## Status: 
+## Status 33c3 - HH 2016: 
 
 ### Open:
 
