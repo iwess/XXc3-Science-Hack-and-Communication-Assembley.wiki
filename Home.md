@@ -1,0 +1,14 @@
+# Welcome to the XXc3-Science-Hack-and-Communication-Assembley wiki!
+
+## Status: 
+
+### Open:
+
+1) Share the Science-Hack-and-Communication-Assembley Idea
+2) Collect ideas for the programm
+3) Schedule the actions at the 33c3
+4) Where to find us at 33c3 -> Location
+
+### Done 
+
+27.11.2011 Announcing at 33c3 Wiki
