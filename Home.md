@@ -4,10 +4,10 @@
 
 ### Open:
 
-1) Share the Science-Hack-and-Communication-Assembley Idea
-2) Collect ideas for the programm
-3) Schedule the actions at the 33c3
-4) Where to find us at 33c3 -> Location
+1 Share the Science-Hack-and-Communication-Assembley Idea
+2 Collect ideas for the programm
+3 Schedule the actions at the 33c3
+4 Where to find us at 33c3 -> Location
 
 ### Done 
 
