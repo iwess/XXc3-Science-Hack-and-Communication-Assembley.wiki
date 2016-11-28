@@ -2,9 +2,9 @@
 
 ## Status 33c3 - HH 2016: 
 
-### Open:
+### Open for support:
 
-1. Share the Science-Hack-and-Communication-Assembley Idea
+1. Share the Science-Hack-and-Communication-Assembley idea in social media and networks
 2. Collect ideas for actions at the 33c3
 3. Schedule the actions at the 33c3
 4. Where to find us at 33c3 -> Location
