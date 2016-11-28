@@ -11,4 +11,4 @@
 
 ### Done 
 
-27.11.2011 Announcing at 33c3 Wiki
+27.11.2011 Announcing at 33c3 Wiki: [33c3 AssembleyListing](https://events.ccc.de/congress/2016/wiki/Assembly:Science_Hack_and_Communication)
