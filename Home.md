@@ -2,21 +2,27 @@
 
 ## Status 33c3 - HH 2016: 
 
-###In Progress - Collection:
+###In Schedule - Collection - Progress
 
 #### Schedule DAY 1 - 27.12.2016
 
+___
+
 #### Schedule DAY 2 - 28.12.2016
+
+______
 
 #### Schedule DAY 3 - 29.12.2016
 
 Open Science Workshop : 14 - 17 Uhr, Hall C.3 by Konrad, Aleimba, Rupi
 [https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop)
+_____
+
 
 #### Schedule DAY 4 - 30.12.2016
 
 
-
+___
 
 ### Open for support:
 
