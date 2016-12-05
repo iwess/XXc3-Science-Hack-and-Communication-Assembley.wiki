@@ -2,7 +2,7 @@
 
 ## Status 33c3 - HH 2016: 
 
-###In Schedule - Collection - Progress
+### Schedule - Collection - in Progress
 
 #### Schedule DAY 1 - 27.12.2016
 
