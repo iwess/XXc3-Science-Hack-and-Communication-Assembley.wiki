@@ -14,8 +14,8 @@ ______
 
 #### Schedule DAY 3 - 29.12.2016
 
-Open Science Workshop : 14 - 17 Uhr, Hall C.3 by Konrad, Aleimba, Rupi
-[https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop)
+Open Science Workshop : 14 - 17 Uhr, Hall C.3 
+[https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop) by Konrad, Aleimba, Rupi
 
 Open Science, Open Research, Open Data, Open Access
 _____
