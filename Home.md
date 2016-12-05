@@ -2,6 +2,22 @@
 
 ## Status 33c3 - HH 2016: 
 
+###In Progress - Collection:
+
+#### Schedule DAY 1 - 27.12.2016
+
+#### Schedule DAY 2 - 28.12.2016
+
+#### Schedule DAY 3 - 29.12.2016
+
+Open Science Workshop : 14 - 17 Uhr, Hall C.3 by Konrad, Aleimba, Rupi
+[https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop)
+
+#### Schedule DAY 4 - 30.12.2016
+
+
+
+
 ### Open for support:
 
 1. Share the Science-Hack-and-Communication-Assembley idea in social media and networks
