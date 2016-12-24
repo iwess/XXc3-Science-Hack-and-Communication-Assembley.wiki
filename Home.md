@@ -20,7 +20,8 @@ ___
 
 #### Schedule DAY 2 - Mi.28.12.2016
 
-### Open Tech and Citizen Science Gathering - 19.00 Uhr , 
+### Open Tech and Citizen Science Gathering - 19.00 Uhr
+with OpenXLabBerlin
 
 
 ______
