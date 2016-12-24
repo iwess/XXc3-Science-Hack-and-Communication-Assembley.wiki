@@ -8,7 +8,7 @@
 
 #### Schedule DAY 0 - Mo.26.12.2016
 
-### Find or Space/Place ;) #33c3
+### Find our Space/Place ;) #33c3 and mark it
 with Alva & 3x3OpnLab ~ 15 Uhr
 
 
