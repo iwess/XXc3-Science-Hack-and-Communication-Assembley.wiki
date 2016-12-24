@@ -4,6 +4,12 @@
 
 ### Schedule - Collection - in Progress
 
+#### Schedule DAY 0 - Mo.26.12.2016
+
+### Find or Space/Place ;) #33c3
+with Alva & 3x3OpnLab ~ 15 Uhr
+
+-------
 #### Schedule DAY 1 - Di.27.12.2016
 
 ___
@@ -23,7 +29,7 @@ Open Science, Open Research, Open Data, Open Access
 _____
 
 
-#### Schedule DAY 4 - 30.12.2016
+#### Schedule DAY 4 - Fr. 30.12.2016
 
 
 ___
