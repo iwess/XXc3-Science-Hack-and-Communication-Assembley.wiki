@@ -2,15 +2,19 @@
 
 ## Status 33c3 - HH 2016: 
 
-### Schedule - Collection - in Progress
+### Schedule - Collection - in Progress ...
+---
+---
 
 #### Schedule DAY 0 - Mo.26.12.2016
 
 ### Find or Space/Place ;) #33c3
 with Alva & 3x3OpnLab ~ 15 Uhr
 
+
 -------
 #### Schedule DAY 1 - Di.27.12.2016
+
 
 ___
 
@@ -18,18 +22,25 @@ ___
 
 ### Open Tech and Citizen Science Gathering - 19.00 Uhr , 
 
+
 ______
 
 #### Schedule DAY 3 - Do.29.12.2016
 
 ### Open Science Workshop : 14 - 17 Uhr, Hall C.3 
 [https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop) by Konrad, Aleimba, Rupi
-
 Open Science, Open Research, Open Data, Open Access
+
+
+
 _____
 
 
 #### Schedule DAY 4 - Fr. 30.12.2016
+
+
+
+
 
 
 ___
@@ -38,8 +49,8 @@ ___
 
 1. Share the Science-Hack-and-Communication-Assembley idea in social media and networks
 2. Collect ideas for actions at the 33c3
-3. Schedule the actions at the 33c3
-4. Where to find us at 33c3 -> Location
+3. Schedule the actions at the 33c3 --> in progress
+4. Where to find us at 33c3 -> Location Day 0
 
 ### Done 
 
