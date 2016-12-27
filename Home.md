@@ -8,9 +8,10 @@
 
 #### Schedule DAY 0 - Mo.26.12.2016
 
-### Find our Space/Place ;) #33c3 and mark it
-with Alva & 3x3OpnLab ~ 15 Uhr
+### Find our Space/Place ;) #33c3 
 
+Ihr findet uns im Garderobenfoyer rechts,
+hinteren Teil des Sendezentrums
 
 -------
 #### Schedule DAY 1 - Di.27.12.2016
