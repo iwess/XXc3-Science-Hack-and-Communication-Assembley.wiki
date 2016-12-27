@@ -20,8 +20,20 @@ ___
 
 #### Schedule DAY 2 - Mi.28.12.2016
 
+### Talk: Es sind die kleinen Dinge im Leben - Talk: Dr. Andre Lampe über Hochauflösungsmikroskopie 
+Hall 1, 11:30 Uhr
+
+### AfterTalk Mikroskopie-Spezial mit Q&A und so ... mit Andre Lampe
+ab 13 Uhr am Science Hack & Communication Assembley
+Garderobenfoyer - rechts (am Sendezentrum)
+
+### Talk: 
+
+
+
+
 ### Open Tech and Citizen Science Gathering - 19.00 Uhr
-with OpenXLabBerlin
+with OpenXLabBerlin Ort noch in Planung
 
 
 ______
