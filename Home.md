@@ -44,7 +44,7 @@ Garderobenfoyer - rechts (am Sendezentrum)
 Calliope Workshop für Kids - 13 bis 14 Uhr, Jugend Hackt, Garderobenfoyer hinten durch und links
 https://events.ccc.de/congress/2016/wiki/Session:Calliope_Workshop
 www.caliope.cc 
-Calliope Board zeigen. Mit dem Calliope Editor werden wir die ersten Schritte zum eigenen Programm machen. 
+Calliope Board - Calliope Editor: ersten Schritte zum eigenen Programm by calliope 
 
 ### Open Education Workshop: - 16 - 17 Uhr, Hall C.4  - Selforganised Sessions
 [https://events.ccc.de/congress/2016/wiki/Session:Open_Education_Workshop] by NMarkus, PeterVanPan (en)
