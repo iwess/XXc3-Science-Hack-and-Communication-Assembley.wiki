@@ -2,7 +2,7 @@
 ## Status 33c3 - HH 2016: 
 
 Für das erste mal, ist das Konzept doch ganz gut aufgegangen.
-Lesons learnt: Der Ort sollte etwas ruhiger sein und etwas mehr Licht haben. Die Nähe zu Open Knowledge Found. und Jugend Hackt und deren Shared Table-Area war gut. Wir sollten zum #34C3 dort näher heran rutschen.
+Lessons learnd: Der Ort sollte etwas ruhiger sein und etwas mehr Licht haben. Die Nähe zu Open Knowledge Found. und Jugend Hackt und deren Shared Table-Area war gut. Wir sollten zum #34C3 dort näher heran rutschen.
 
 ### Schedule - Review und Sammlung an interessanten Links einfüllen
 
