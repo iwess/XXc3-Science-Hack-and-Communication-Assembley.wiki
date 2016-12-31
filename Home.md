@@ -21,20 +21,20 @@ ___
 #### Schedule DAY 2 - Mi.28.12.2016
 
 ### Talk: Es sind die kleinen Dinge im Leben - Talk: Andre Lampe über Hochauflösungsmikroskopie und Rohdaten
-Hall 1, 11:30 Uhr
-[https://media.ccc.de/v/33c3-8237-es_sind_die_kleinen_dinge_im_leben]https://media.ccc.de/v/33c3-8237-es_sind_die_kleinen_dinge_im_leben
+Hall 1, 11:30 Uhr   
+[https://media.ccc.de/v/33c3-8237-es_sind_die_kleinen_dinge_im_leben]
 
 ### AfterTalk-Meetup -  Mikroskopie-Spezial mit Q&A und so ... mit Andre Lampe
 ab 13 Uhr am Science Hack & Communication Assembley
 Garderobenfoyer - rechts (am Sendezentrum)
 
-### Schulen und Schüler an Technonologien heranführen
+### Schulen und Schüler an Technonologien heranführen - Selforganised Sessions
 Calliope Workshop für Kids - 13 bis 14 Uhr, Jugend Hackt, Garderobenfoyer hinten durch und links
 https://events.ccc.de/congress/2016/wiki/Session:Calliope_Workshop
 www.caliope.cc 
 Calliope Board zeigen. Mit dem Calliope Editor werden wir die ersten Schritte zum eigenen Programm machen. 
 
-### Open Education Workshop: - 16 - 17 Uhr, Hall C.4
+### Open Education Workshop: - 16 - 17 Uhr, Hall C.4  - Selforganised Sessions
 [https://events.ccc.de/congress/2016/wiki/Session:Open_Education_Workshop] by NMarkus, PeterVanPan (en)
 #### Links:
 Padlet: http://padlet.haake.be/
@@ -42,7 +42,7 @@ EtherPad https://pad.okfn.de/p/33c3-open-education
 Gdrive https://goo.gl/hvCQoP
 link page: https://haake.be/links 
 
-### LoRaWan - 
+### LoRaWan  - Selforganised Sessions
 18:30 - 19:30 Introduction - Freifunk Assembley Speaker Corner - UG links (neben Lounge)
 https://events.ccc.de/congress/2016/wiki/Session:LoRaWAN%E2%80%93Freifunk_der_Dinge
 An introduction to a crowd-sourced long-range radio network for autonomous devices. 
@@ -59,7 +59,7 @@ ______
 
 #### Schedule DAY 3 - Do.29.12.2016
 
-### Open Science Workshop : 14 - 17 Uhr, Hall C.3 
+### Open Science Workshop : 14 - 17 Uhr, Hall C.3  - Selforganised Sessions
 [https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop](https://events.ccc.de/congress/2016/wiki/Session:Open_Science_Workshop) by Konrad, Aleimba, Rupi
 Open Science, Open Research, Open Data, Open Access
 
@@ -73,10 +73,16 @@ _____
 
 #### Schedule DAY 4 - Fr. 30.12.2016
 
+Talk:  Genetic Codes and what they tell us – and everyone else - Adora Bell - Hall 1 / 13 Uhr
+https://media.ccc.de/v/33c3-8221-genetic_codes_and_what_they_tell_us_and_everyone_else
 
 
+### Workshop: Punished by the robot teacher? - Role of technology in education - 13 Uhr - C.4.1
+ by Nikola (en) [https://events.ccc.de/congress/2016/wiki/Session:Punished_by_the_robot_teacher%3F_-_Role_of_technology_in_education#_c644ad28dcd8b758f7e30508b09c9bf1]
 
-
+Presentation Slides: 
+[https://events.ccc.de/congress/2016/wiki/File:Technology_in_education_and_for-profit_interest_Workshop.pdf]
+Pad: http://pad.okfn.org/p/Punished_by_a_robot_teacher 
 
 ___
 
