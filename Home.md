@@ -33,10 +33,8 @@ Hall 1, 11:30 Uhr
 ### Talk:  Welcome to the Anthropocene? (Did) We Accidentally a New Geological Epoch(?)    
 Hall1, 13:00 Uhr by KaLeiMai   
 The Anthropocene is widely understood to mean the current "period of Earth's history during which humans have a decisive influence on the state, dynamics and future" of this planet.
-####  ReLive:    
-[https://media.ccc.de/v/33c3-7860-welcome_to_the_anthropocene]   
-### Slides:    
-https://slides.com/kaleimai
+ReLive: [https://media.ccc.de/v/33c3-7860-welcome_to_the_anthropocene]   
+Slides:  [https://slides.com/kaleimai]
 
 ### AfterTalk-Meetup -  Mikroskopie-Spezial mit Q&A und so ... mit Andre Lampe
 ab 13 Uhr am Science Hack & Communication Assembley
