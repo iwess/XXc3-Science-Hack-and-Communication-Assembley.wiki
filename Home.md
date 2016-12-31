@@ -78,8 +78,9 @@ Open Science, Open Research, Open Data, Open Access
 
 ### Your Glowing Micropet: 17 - 19 Uhr, Hall C.3 - Selforganised Sessions
 [https://events.ccc.de/congress/2016/wiki/Session:Your_own_Glowing_Micropet!#_e32112845c816d8bd5135c4b748134b3]
-by M4thi1da & Friends
-Enter this Workshop to get a sample of your very own glow-in-the-dark pet! We will be playing around with Aliibvibrio Fischeri, a bioluminescent bacterium living all over the world's oceans. 
+by M4thi1da & Friends   
+
+Enter this Workshop to get a sample of your very own glow-in-the-dark pet! Playing around with Aliibvibrio Fischeri, a bioluminescent bacterium living all over the world's oceans. 
 
 
 _____
@@ -87,7 +88,7 @@ _____
 
 #### Schedule DAY 4 - Fr. 30.12.2016
 
-Talk:  Genetic Codes and what they tell us – and everyone else - Adora Bell - Hall 1 / 13 Uhr
+### Talk:  Genetic Codes and what they tell us – and everyone else - Adora Bell - Hall 1 / 13 Uhr
 https://media.ccc.de/v/33c3-8221-genetic_codes_and_what_they_tell_us_and_everyone_else
 
 
@@ -97,7 +98,8 @@ https://media.ccc.de/v/33c3-8221-genetic_codes_and_what_they_tell_us_and_everyon
 How will your children be educated? Come and learn more about global education policy on IT and contribute with your own vision. 
 
 Presentation Slides: 
-[https://events.ccc.de/congress/2016/wiki/File:Technology_in_education_and_for-profit_interest_Workshop.pdf]
+[https://events.ccc.de/congress/2016/wiki/File:Technology_in_education_and_for-profit_interest_Workshop.pdf]   
+
 Pad: http://pad.okfn.org/p/Punished_by_a_robot_teacher 
 
 ___
