@@ -1,5 +1,4 @@
 # Welcome to the XXc3-Science-Hack-and-Communication-Assembley wiki!
-
 ## Status 33c3 - HH 2016: 
 
 Für das erste mal, ist das Konzept doch ganz but aufgegangen.
@@ -7,15 +6,14 @@ Lesons learnt: Der Ort sollte etwas ruhiger sein und etwas mehr Licht haben. Die
 
 ### Schedule - Review und Sammlung an interessanten Links einfüllen
 
+----------
 
 #### Schedule DAY 0 - Mo.26.12.2016
 
-### Find our Space/Place ;) #33c3 
+* Find our Space/Place ;) #33c3 
+* Wir sind im CCH im Garderobenfoyer rechts, im hinteren Teil des Sendezentrums untergebracht.
+* Wir brauchen mehr Licht.
 
-Wir sind im CCH im Garderobenfoyer rechts, im hinteren Teil des Sendezentrums untergebracht.
-Wir brauchen mehr Licht.
-
--------
 -------
 #### Schedule DAY 1 - Di.27.12.2016
 
