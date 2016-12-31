@@ -2,19 +2,24 @@
 
 ## Status 33c3 - HH 2016: 
 
-### Schedule - Review-Collection and interessante Links  ...
----
+Für das erste mal, ist das Konzept doch ganz but aufgegangen.
+Lesons learnt: Der Ort sollte etwas ruhiger sein und etwas mehr Licht haben. Die Nähe zu OpenKnowledge und Jugend Hackt und deren Shared Table-Area war gut. Vielleicht können wir zum #34C3 dort näher heranrutschen.
+
+### Schedule - Review und Sammlung an interessanten Links einfüllen
+
 
 #### Schedule DAY 0 - Mo.26.12.2016
 
 ### Find our Space/Place ;) #33c3 
 
-Wir sind im Garderobenfoyer rechts, im hinteren Teil des Sendezentrums untergebracht.
+Wir sind im CCH im Garderobenfoyer rechts, im hinteren Teil des Sendezentrums untergebracht.
+Wir brauchen mehr Licht.
 
 -------
 -------
 #### Schedule DAY 1 - Di.27.12.2016
 
+Zusammenfinden und Orientierungstag.
 
 ___
 
@@ -64,8 +69,10 @@ ______
 Open Science, Open Research, Open Data, Open Access
 
 
-
-###
+### Your Glowing Micropet: 17 - 19 Uhr, Hall C.3 - Selforganised Sessions
+[https://events.ccc.de/congress/2016/wiki/Session:Your_own_Glowing_Micropet!#_e32112845c816d8bd5135c4b748134b3]
+by M4thi1da & Friends
+Enter this Workshop to get a sample of your very own glow-in-the-dark pet! We will be playing around with Aliibvibrio Fischeri, a bioluminescent bacterium living all over the world's oceans. 
 
 
 _____
@@ -80,6 +87,8 @@ https://media.ccc.de/v/33c3-8221-genetic_codes_and_what_they_tell_us_and_everyon
 ### Workshop: Punished by the robot teacher? - Role of technology in education - 13 Uhr - C.4.1
  by Nikola (en) [https://events.ccc.de/congress/2016/wiki/Session:Punished_by_the_robot_teacher%3F_-_Role_of_technology_in_education#_c644ad28dcd8b758f7e30508b09c9bf1]
 
+How will your children be educated? Come and learn more about global education policy on IT and contribute with your own vision. 
+
 Presentation Slides: 
 [https://events.ccc.de/congress/2016/wiki/File:Technology_in_education_and_for-profit_interest_Workshop.pdf]
 Pad: http://pad.okfn.org/p/Punished_by_a_robot_teacher 
@@ -90,6 +99,7 @@ ___
 
 1. Share the Science-Hack-and-Communication-Assembley idea in social media and networks
 2. Collect ideas for actions at the 34c3
+3. Share informations from the workshops at the 33c3 
 
 ### Closed
 3. Schedule the actions at the 33c3 --> in progress
