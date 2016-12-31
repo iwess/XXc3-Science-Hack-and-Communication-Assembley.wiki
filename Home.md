@@ -26,12 +26,23 @@ ___
 #### Schedule DAY 2 - Mi.28.12.2016
 
 ### Talk: Es sind die kleinen Dinge im Leben - Talk: Andre Lampe über Hochauflösungsmikroskopie und Rohdaten
+von Mikroskopen, Wahrnehmung und warum das kaum jemanden interessiert 
 Hall 1, 11:30 Uhr   
 [https://media.ccc.de/v/33c3-8237-es_sind_die_kleinen_dinge_im_leben]
+
+### Talk:  Welcome to the Anthropocene? (Did) We Accidentally a New Geological Epoch(?)    
+Hall1, 13:00 Uhr by KaLeiMai   
+The Anthropocene is widely understood to mean the current "period of Earth's history during which humans have a decisive influence on the state, dynamics and future" of this planet.
+####  ReLive:    
+[https://media.ccc.de/v/33c3-7860-welcome_to_the_anthropocene]   
+### Slides:    
+https://slides.com/kaleimai
 
 ### AfterTalk-Meetup -  Mikroskopie-Spezial mit Q&A und so ... mit Andre Lampe
 ab 13 Uhr am Science Hack & Communication Assembley
 Garderobenfoyer - rechts (am Sendezentrum)
+
+
 
 ### Schulen und Schüler an Technonologien heranführen - Selforganised Sessions
 Calliope Workshop für Kids - 13 bis 14 Uhr, Jugend Hackt, Garderobenfoyer hinten durch und links
