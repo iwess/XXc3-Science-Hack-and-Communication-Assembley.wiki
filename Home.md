@@ -1,6 +1,7 @@
 # Welcome to the XXc3-Science-Hack-and-Communication-Assembley wiki!
 
-This site will be updated around **Oktober / November** for the running year.
+This site will be updated around **Oktober / November** for the running year. 
+Content List on the right : Upcoming 34c3 Leipzig
 
 Feel free to share ideas for the Assembley if you planning to join the congress or inspire us
 
