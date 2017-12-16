@@ -1,7 +1,7 @@
 # Welcome to the XXc3-Science-Hack-and-Communication-Assembley wiki!
 
 This site will be updated around **Oktober / November** for the running year. 
-Content List on the right : Upcoming 34c3 Leipzig
+Content List on the right : [Upcoming 34c3](https://github.com/iwess/XXc3-Science-Hack-and-Communication-Assembley/wiki//34c3---2017)
 
 Feel free to share ideas for the Assembley if you planning to join the congress or inspire us
 
